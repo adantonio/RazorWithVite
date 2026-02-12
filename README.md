@@ -22,7 +22,7 @@ A modern .NET Razor Pages application pre-configured with Bootstrap, SCSS, jQuer
 
 1. **Clone the repository**
    ```bash
-   git clone <repo-url>
+   git clone https://github.com/adantonio/RazorWithVite.git
    cd RazorWithVite
    ```
 
